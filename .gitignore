@@ -1,0 +1,11 @@
+node_modules/
+data/raw/
+*.log
+
+# 抓取产物与人工整理记录：都是本机私有数据，不进版本库。
+# 仓库里只保留 data/sample/ 下的合成样例。
+data/catalog.jsonl
+data/catalog.db
+data/catalog-index.json
+data/summary.md
+data/collection-manual.json
